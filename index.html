@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Curso de Registro Acadêmico — Educatio</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background: #f0f4f8;
+      color: #1a202c;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+    }
+
+    header {
+      background: #1a3c5e;
+      width: 100%;
+      padding: 20px 40px;
+      text-align: center;
+      position: fixed;
+      top: 0;
+      left: 0;
+      z-index: 100;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.2);
+    }
+
+    header span {
+      color: #a8c8e8;
+      font-size: 0.9rem;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      font-weight: 600;
+    }
+
+    header h1 {
+      color: #ffffff;
+      font-size: 1.4rem;
+      margin-top: 4px;
+    }
+
+    main {
+      margin-top: 110px;
+      max-width: 760px;
+      width: 90%;
+      padding: 60px 0 80px;
+    }
+
+    .card {
+      background: #ffffff;
+      border-radius: 16px;
+      padding: 48px 52px;
+      box-shadow: 0 4px 24px rgba(0,0,0,0.08);
+      text-align: center;
+    }
+
+    .icon {
+      font-size: 3.5rem;
+      margin-bottom: 20px;
+    }
+
+    .card h2 {
+      font-size: 1.8rem;
+      color: #1a3c5e;
+      margin-bottom: 12px;
+    }
+
+    .card .subtitle {
+      font-size: 1rem;
+      color: #4a6f8a;
+      margin-bottom: 32px;
+      font-weight: 500;
+    }
+
+    .divider {
+      width: 60px;
+      height: 3px;
+      background: #2a7abf;
+      margin: 0 auto 32px;
+      border-radius: 2px;
+    }
+
+    .card p {
+      font-size: 1.05rem;
+      color: #4a5568;
+      line-height: 1.8;
+      margin-bottom: 20px;
+    }
+
+    .highlights {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+      gap: 16px;
+      margin: 36px 0;
+    }
+
+    .highlight-item {
+      background: #eef4fb;
+      border-left: 4px solid #2a7abf;
+      border-radius: 8px;
+      padding: 16px 18px;
+      text-align: left;
+    }
+
+    .highlight-item strong {
+      display: block;
+      color: #1a3c5e;
+      font-size: 0.95rem;
+      margin-bottom: 4px;
+    }
+
+    .highlight-item span {
+      color: #5a7a95;
+      font-size: 0.85rem;
+    }
+
+    .cta {
+      margin-top: 40px;
+      background: #1a3c5e;
+      color: #ffffff;
+      padding: 14px 36px;
+      border: none;
+      border-radius: 8px;
+      font-size: 1rem;
+      font-weight: 600;
+      cursor: default;
+      display: inline-block;
+      letter-spacing: 0.5px;
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      color: #8fa8bc;
+      font-size: 0.82rem;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <span>Educatio</span>
+    <h1>Curso de Registro Acadêmico</h1>
+  </header>
+
+  <main>
+    <div class="card">
+      <div class="icon">🎓</div>
+      <h2>Bem-vindo(a) ao Curso!</h2>
+      <p class="subtitle">Registro Acadêmico — Formação Essencial para Profissionais da Educação</p>
+      <div class="divider"></div>
+
+      <p>
+        É com grande satisfação que recebemos você neste curso. Aqui você vai desenvolver as competências
+        necessárias para atuar com excelência nos processos de registro e documentação acadêmica,
+        fundamentais para o funcionamento das instituições de ensino.
+      </p>
+
+      <p>
+        Ao longo do curso, você terá acesso a conteúdos práticos, legislação atualizada e situações
+        reais do cotidiano do Registro Acadêmico — tudo organizado de forma clara e progressiva.
+      </p>
+
+      <div class="highlights">
+        <div class="highlight-item">
+          <strong>Legislação Vigente</strong>
+          <span>Normas e resoluções aplicadas ao registro acadêmico</span>
+        </div>
+        <div class="highlight-item">
+          <strong>Documentação</strong>
+          <span>Emissão, controle e arquivamento de documentos</span>
+        </div>
+        <div class="highlight-item">
+          <strong>Matrícula e Histórico</strong>
+          <span>Fluxos e procedimentos do ciclo acadêmico</span>
+        </div>
+        <div class="highlight-item">
+          <strong>Atendimento</strong>
+          <span>Boas práticas no suporte ao aluno e à instituição</span>
+        </div>
+      </div>
+
+      <p>
+        Esteja presente, participe das atividades e aproveite cada conteúdo ao máximo.
+        Sua dedicação aqui reflete diretamente na qualidade do serviço prestado aos estudantes.
+      </p>
+
+      <div class="cta">Bons estudos! ✨</div>
+    </div>
+  </main>
+
+  <footer>
+    &copy; 2026 Educatio — Todos os direitos reservados
+  </footer>
+
+</body>
+</html>
